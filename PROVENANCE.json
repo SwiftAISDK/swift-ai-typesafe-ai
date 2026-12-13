@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-typesafe-ai",
-  "version": "1.4.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.4.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -17,28 +17,28 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/typesafe-ai 3.0.47.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.3.0 to 1.9.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/typesafe-ai request identity to 3.0.51.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-typesafe-ai",
   "upstream": [
     {
       "name": "@ai-sdk/typesafe-ai",
-      "reviewedVersion": "3.0.47",
+      "reviewedVersion": "3.0.51",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.typeSafeAI`, `TypeSafeAIProvider`, `TypeSafeAIEvaluationModel`, `TypeSafeAIDecisionModel`, `TypeSafeAIDecisionModelOptions`, `WeeklyCore20261018Tests.swift`, `TypesafeAIProviderTests.swift`, `DecisionProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.typeSafeAI`, `TypeSafeAIProvider`, `TypeSafeAIEvaluationModel`, `TypeSafeAIDecisionModel`, `TypeSafeAIDecisionModelOptions`, `WeeklyCore20261018Tests.swift`, `TypesafeAIProviderTests.swift`, `DecisionProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-AJP7swsNRlUPOEZwesfBS2f2Kaomi85jXaB91UbkNUWEO9kMW8apod9KELUcVxESoW3yUmWVyc0rF5SleEuDlQ==",
-      "sourceRef": "npm:@ai-sdk/typesafe-ai@3.0.47",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-8zOh4uPF6+j4jQiSD90IYLYxyMjqYvZ4cOZn+V/qNQXzb9fFGYsKo/Iup7WOBbmD9NLKnTgGC0lj9D0ULOOFkw==",
+      "sourceRef": "npm:@ai-sdk/typesafe-ai@3.0.51",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/typesafe-ai request identity to 3.0.51."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -65,7 +65,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Sources/SwiftAITypeSafeAI/PublishedModelCapabilities.swift",
-      "sha256": "d5cbdb6219f91389f5edd84fbb21cd23e7a7f047ee0dcb1f93197c62f2274c7e"
+      "sha256": "2506843ac378ac0f793efbc70b3a3bfcc5bd15c835424cc46340368e93dd45f7"
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Sources/SwiftAITypeSafeAI/TypeSafeAIProviderSettings.swift",
@@ -85,7 +85,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Sources/SwiftAITypeSafeAI/TypesafeAIProvider.swift",
-      "sha256": "b757a25c08941e9dada80973de2310b238cff14182623e7e1d69e41ec7079610"
+      "sha256": "95a0475783ca9a09a167afd256d1499d3f70b72d96825e45e13eef0a2c1c2276"
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Tests/SwiftAITypeSafeAITests/FixtureDownloadTransport.swift",
@@ -105,7 +105,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Tests/SwiftAITypeSafeAITests/TypesafeAIProviderTests.swift",
-      "sha256": "3351f03c084244b03874b3f5d4175c5dd8b2757e9f5203210e47ac48ce31a287"
+      "sha256": "2a0fa9348c489ff7ddaaa6c02715e392e04e52c64aa13a80ff6a7c06e3df6270"
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Tests/SwiftAITypeSafeAITests/Weekly20261101CredentialsTests.swift",
