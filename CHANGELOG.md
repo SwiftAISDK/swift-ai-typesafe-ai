@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.1
+## 1.4.2
 
-- Refresh the @ai-sdk/typesafe-ai request identity to 3.0.51.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Add Jev 1.16.0 to the decision catalog.
+  Compatibility: Existing model identifiers remain supported. Requires SwiftAI core 2.0.0.

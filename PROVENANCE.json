@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-typesafe-ai",
-  "version": "1.4.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.4.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/typesafe-ai request identity to 3.0.51.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Add Jev 1.16.0 to the decision catalog.",
+      "compatibility": "Existing model identifiers remain supported. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-typesafe-ai",
   "upstream": [
     {
       "name": "@ai-sdk/typesafe-ai",
-      "reviewedVersion": "3.0.51",
+      "reviewedVersion": "3.0.59",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.typeSafeAI`, `TypeSafeAIProvider`, `TypeSafeAIEvaluationModel`, `TypeSafeAIDecisionModel`, `TypeSafeAIDecisionModelOptions`, `WeeklyCore20261018Tests.swift`, `TypesafeAIProviderTests.swift`, `DecisionProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-typesafe-ai/Porting/map.json and the package test suite. Matching-release comparison for 3.0.51 to 3.0.59.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-8zOh4uPF6+j4jQiSD90IYLYxyMjqYvZ4cOZn+V/qNQXzb9fFGYsKo/Iup7WOBbmD9NLKnTgGC0lj9D0ULOOFkw==",
-      "sourceRef": "npm:@ai-sdk/typesafe-ai@3.0.51",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-q06FtBGXVflDITqhgqQtrKNIuR2OvtpwEWXBE0ekPm48gZ7iXieYwxrjz9O15qROwzpcjyDVOT1N6ixcGKimWw==",
+      "sourceRef": "npm:@ai-sdk/typesafe-ai@3.0.59",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/typesafe-ai request identity to 3.0.51."
+      "contractReview": "Add the Jev 1.16.0 decision model and its catalog capabilities."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -65,7 +65,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Sources/SwiftAITypeSafeAI/PublishedModelCapabilities.swift",
-      "sha256": "2506843ac378ac0f793efbc70b3a3bfcc5bd15c835424cc46340368e93dd45f7"
+      "sha256": "9de4c084da5dcbc510e5821a32e8b71d16a4ec075a517f7a31a24e6c9488880c"
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Sources/SwiftAITypeSafeAI/TypeSafeAIProviderSettings.swift",
@@ -85,7 +85,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Sources/SwiftAITypeSafeAI/TypesafeAIProvider.swift",
-      "sha256": "95a0475783ca9a09a167afd256d1499d3f70b72d96825e45e13eef0a2c1c2276"
+      "sha256": "5ce73c1dc187b85310410611d04febb9b5d49da06431f537687caf91bad3f40d"
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Tests/SwiftAITypeSafeAITests/FixtureDownloadTransport.swift",
@@ -101,11 +101,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Tests/SwiftAITypeSafeAITests/TypeSafeAIUpstreamParityTests.swift",
-      "sha256": "e2e609c4682db330f24195f63ed25810c083d92736e0b3082fe0d6fa23fa5ee7"
+      "sha256": "4bc3b3d75f1de41e8a841d0453210e3c5417f727b2174dacb1e87e0a040ca22b"
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Tests/SwiftAITypeSafeAITests/TypesafeAIProviderTests.swift",
-      "sha256": "2a0fa9348c489ff7ddaaa6c02715e392e04e52c64aa13a80ff6a7c06e3df6270"
+      "sha256": "35805bab2c267691c582381640b3458bad1cda096b9aea909e40417115d36347"
     },
     {
       "canonicalPath": "Packages/swift-ai-typesafe-ai/Tests/SwiftAITypeSafeAITests/Weekly20261101CredentialsTests.swift",
